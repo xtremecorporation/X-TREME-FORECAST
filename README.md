@@ -16,6 +16,25 @@ A free, open-source native Android weather intelligence app by
 - **APK size:** ~906 KB
 - **Website:** https://xtcorp.pro.bd/products/x-treme-forecast
 
+## Free Android weather app for Bangladesh — X-TREME FORECAST
+
+Looking for a **free weather app for Android** made for **Bangladesh weather** — আবহাওয়া, বৃষ্টির রাডার আর সতর্কতা বাংলায়? **X-TREME FORECAST** is a free, open-source Android weather app by X-TREME CORPORATION with a live rain radar map, severe-weather alerts, air quality (AQI), ECMWF/GFS/ICON model comparison and smart agriculture tips, fully in **English and Bangla (বাংলা)**. No account, no ads, no tracking.
+
+- **Product page (features and download):** https://xtcorp.pro.bd/products/x-treme-forecast
+- **Project breakdown (why we built it, what it does, current status):** https://xtcorp.pro.bd/projects/x-treme-forecast
+
+### More from X-TREME CORPORATION
+
+- **[X-TREME PLAY'S](https://xtcorp.pro.bd/products/x-treme-plays)** — free Windows media player and music companion with a soundboard, offline downloads and Discord audio sharing.
+- **[X-TREME FORECAST](https://xtcorp.pro.bd/products/x-treme-forecast)** — free Android weather app for Bangladesh with live rain radar, alerts and air quality, in English and Bangla.
+- **[X-TREME TURBO MANAGER](https://xtcorp.pro.bd/products/x-treme-turbo-manager)** — free Windows download manager with segmented, resumable downloads, queues and a scheduler.
+- **[Neko](https://xtcorp.pro.bd/products/neko)** — free Discord AI agent bot: connect ChatGPT, Claude or Gemini with your own API key and let your AI build and manage your Discord server.
+- **[X-TREME RUN'S](https://xtcorp.pro.bd/products/x-treme-run-s)** — free link shortener with QR codes and click tracking at [xtr.asf.run](https://xtr.asf.run), plus 56 free online tools.
+
+Made with ❤️ in Bangladesh by [X-TREME CORPORATION](https://xtcorp.pro.bd).
+
+---
+
 ## Download & install
 
 1. Go to [Releases](https://github.com/xtremecorporation/X-TREME-FORECAST/releases)
