@@ -7,7 +7,7 @@ A free, open-source native Android weather intelligence app by
 
 ![Version](https://img.shields.io/badge/version-3.1-blue)
 ![Platform](https://img.shields.io/badge/platform-Android%208.0%2B-green)
-![License](https://img.shields.io/badge/license-MIT-lightgrey)
+![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-lightgrey)
 ![Language](https://img.shields.io/badge/language-English%20%2B%20%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-orange)
 
 - **Package:** `com.xtreme.forecast`
@@ -114,7 +114,7 @@ strings in sync for any user-facing text.
 
 ## License
 
-MIT — see [LICENSE](LICENSE). The license covers the source code only:
+PolyForm Noncommercial License 1.0.0 — see [LICENSE](LICENSE). Personal and other noncommercial use is permitted; commercial use requires written permission from X-TREME CORPORATION. The license covers the source code only:
 the **X-TREME** name and the fox logo are brand assets of
 X-TREME CORPORATION and are not licensed for reuse in other products.
 
